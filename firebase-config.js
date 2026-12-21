@@ -1,11 +1,11 @@
-// Paste the web app config from Firebase here (Project settings > Your apps > Web app > Config).
+// Firebase web app config (project taamir-report).
 // These values are not secret: every web page that uses Firebase shows them.
-// Leave apiKey empty and comments are kept in each visitor's browser only.
+// Access is controlled by the Firestore security rules (see firestore.rules).
 window.FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyCRLu6F895DX_rDdePmd7rGdkIEQ8k41BM",
+  authDomain: "taamir-report.firebaseapp.com",
+  projectId: "taamir-report",
+  storageBucket: "taamir-report.firebasestorage.app",
+  messagingSenderId: "906796730381",
+  appId: "1:906796730381:web:23f5c43add424d6894ad44"
 };
