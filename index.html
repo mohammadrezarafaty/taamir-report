@@ -117,6 +117,7 @@ footer.band{background:var(--soft);font-size:14px;color:var(--mut)}
 .tf{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
 .cmp-t td:first-child{font-weight:600}
 </style>
+<link rel="stylesheet" href="mobile.css">
 </head>
 <body>
 <header class="band">
@@ -484,5 +485,6 @@ addEventListener("claude:export",e=>e.detail.setRows("#vids",V.map((v,i)=>({"Ran
 </script>
 <script src="firebase-config.js"></script>
 <script type="module" src="comments-live.js"></script>
+<script defer src="mobile.js"></script>
 </body>
 </html>
