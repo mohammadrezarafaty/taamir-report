@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viral home content</title>
+<meta name="claude:search" content="An English research report on 20 viral Instagram reels and 10 successful Instagram pages in home renovation, construction, remodeling and interior and exterior design. Shows views, view-to-follower ratio, hook, reasons each video went viral, full page profiles and each page's repeating content formula. Teal and orange report with a bar chart, video cards and profile sections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1413);--ink:light-dark(#18201e,#e9efed);--mut:light-dark(#56625f,#9aa8a4);--band:#0d5753;--band-ink:#f2fbf9;--acc:#ff6a2b;--acc-ink:light-dark(#c44210,#ff8f5e);--line:light-dark(#e3e8e6,#24302d);--soft:light-dark(#f1f6f5,#16201e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+header.band{background:var(--band);color:var(--band-ink)}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin:0 0 16px;font-weight:800}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:0 0 8px;font-weight:800}
+h3{font-size:19px;margin:0;line-height:1.3}
+p{margin:0 0 12px;max-width:70ch}
+a{color:inherit}
+.url{font-size:13.5px;color:var(--acc-ink);overflow-wrap:anywhere;word-break:break-all}
+.lede{font-size:17px;opacity:.92}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.kpis{display:flex;flex-wrap:wrap;gap:24px;margin-top:20px}
+.kpis b{display:block;font:800 32px/1.1 "Inter Tight",sans-serif;color:#fff}
+.kpis span{font-size:14px;opacity:.85}
+.chart{background:rgba(255,255,255,.07);border-radius:14px;padding:18px}
+.chart h3{font-size:15px;font-weight:600;margin-bottom:10px;opacity:.9}
+.row{display:grid;grid-template-columns:10.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px;margin:7px 0}
+.row .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar{height:16px;border-radius:4px;background:rgba(255,255,255,.18);position:relative}
+.bar i{position:absolute;inset-block:0;left:0;border-radius:4px;background:var(--acc)}
+.bar i.ai{background:repeating-linear-gradient(135deg,var(--acc) 0 6px,#ffb48f 6px 12px)}
+.row .v{text-align:right;font-weight:600}
+.note{font-size:13px;opacity:.8;margin-top:8px}
+nav.scroll{display:flex;gap:8px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);white-space:nowrap;overflow-x:auto}
+nav a{padding:10px 14px;border-radius:999px;background:var(--soft);text-decoration:none;font-size:14px}
+.pat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:20px}
+.pat div{border-top:3px solid var(--ink);padding-top:12px}
+.pat b{font-size:17px}
+.pat p{font-size:15px;color:var(--mut);margin-top:6px}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:22px}
+.card{background:var(--soft);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.rk{font:800 26px/1 "Inter Tight",sans-serif;color:var(--acc)}
+.h{font-size:14px;color:var(--mut)}
+.nums{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.nums b{font-size:18px}
+.hook{font-size:15px;border-left:3px solid var(--acc);padding-left:10px}
+.why{font-size:15px;color:var(--mut);margin:0}
+.tag{display:inline-block;font-size:12.5px;padding:2px 9px;border-radius:999px;background:var(--acc);color:#fff;font-weight:600}
+.card .url{margin-top:auto}
+.clip{width:100%;aspect-ratio:9/16;max-height:560px;background:#000;border-radius:10px;display:block;margin-top:auto}
+.mute{font-size:12px;color:#8a6d00}
+.ig{font-size:13px;color:var(--acc-ink)}
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:20px}
+.fx div{background:var(--soft);border-radius:14px;padding:16px 18px;border-top:4px solid var(--acc)}
+.fx b{display:block;font:800 20px/1.2 "Inter Tight",sans-serif;margin-bottom:6px}
+.fx p{font-size:15px;color:var(--mut);margin:0}
+.eq{font:800 clamp(20px,2.6vw,28px)/1.3 "Inter Tight",sans-serif;margin:14px 0 4px}
+.eq em{font-style:normal;color:var(--acc-ink)}
+.ftab{width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px}
+.ftab th,.ftab td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.ftab th{font-size:13px;color:var(--mut);font-weight:600}
+.fit{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.fit.f{background:#1f8a5b;color:#fff}.fit.p{background:#e0a419;color:#1b1b1b}.fit.n{background:var(--line);color:var(--ink)}
+.tw{overflow-x:auto}
+.pages{display:grid;gap:26px;margin-top:22px}
+.pg{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:26px;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:780px){.pg{grid-template-columns:minmax(0,1fr);gap:12px}}
+.side h3{font-size:22px}
+.side .hd{color:var(--mut);font-size:14px;margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.stats b{display:block;font:800 22px/1.1 "Inter Tight",sans-serif}
+.stats span{font-size:13px;color:var(--mut)}
+.side .meta{font-size:14px;margin:4px 0}
+.side .meta em{font-style:normal;color:var(--mut)}
+.pg dl{margin:0;display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 16px}
+@media(max-width:520px){.pg dl{grid-template-columns:minmax(0,1fr)}.pg dd{margin-bottom:8px}}
+.pg dt{font-weight:600}
+.pg dd{margin:0;color:var(--mut)}
+.pg dd.bio{font-style:italic}
+.tops{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.tops li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px;font-size:14px}
+.tops b{color:var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:2px;margin-top:16px}
+.steps div{background:var(--band);color:var(--band-ink);padding:14px 16px}
+.steps b{display:block;color:#ffd2bd;font-size:14px}
+.minor{font-size:14px;color:var(--mut)}
+footer.band{background:var(--soft);font-size:14px;color:var(--mut)}
+.ukp b{color:var(--ink)}.ukp span{color:var(--mut);opacity:1}
+.cmbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px max(5vw,16px);background:var(--soft);border-bottom:1px solid var(--line);font-size:14px}
+.cmbar b{font-weight:600}.cmbar span{color:var(--mut)}
+.cmbar button,.cm button[type=submit]{font:600 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border-radius:999px;border:0;background:var(--acc);color:#fff;cursor:pointer}
+.cmbar button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+#cmmsg{color:var(--acc-ink);font-weight:600}
+#cmout{width:100%;min-height:120px;font:14px/1.5 Inter,sans-serif}
+.cm{margin-top:14px}.cm.in-card{margin-top:4px}
+.cmt{font:600 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border-radius:999px;border:1px dashed var(--mut);background:transparent;color:var(--ink);cursor:pointer}
+.cm.on-band .cmt{color:var(--band-ink);border-color:rgba(255,255,255,.5)}
+.cmt:focus-visible,.cm button:focus-visible,.cm textarea:focus-visible,.cm input:focus-visible,.cmbar button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.cmp{margin-top:10px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;max-width:70ch}
+.cmi{border-bottom:1px solid var(--line);padding:6px 0 8px}
+.cmh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:13px}
+.cmh span{color:var(--mut)}
+.cmd{margin-left:auto;background:none;border:0;color:var(--acc-ink);font:13px Inter,sans-serif;cursor:pointer;min-height:32px}
+.cmi p{margin:4px 0 0;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cmf{display:grid;gap:8px;margin-top:8px}
+.cmlab{font-size:13px;color:var(--mut)}
+.cmf textarea,.cmf input{font:16px Inter,sans-serif;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);width:100%}
+.cmr{display:flex;gap:8px;flex-wrap:wrap}.cmr input{flex:1 1 12em;width:auto}
+.cmp[hidden]{display:none}
+.tf{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.cmp-t td:first-child{font-weight:600}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="in hero">
+  <div>
+   <h1>In home content, the idea beats the follower count</h1>
+   <p class="lede">The biggest reels in this niche often come from small accounts. A before/after from a 92K-follower architecture studio reached 134M views. A "design that's easy to clean" tip from a 21K-follower page reached 44M. The winning patterns repeat: a dramatic transformation, a divisive opinion, or an everyday pain point at home.</p>
+   <div class="kpis">
+    <div><b>20</b><span>viral reels</span></div>
+    <div><b>10</b><span>successful pages</span></div>
+    <div><b>6</b><span>repeating patterns</span></div>
+   </div>
+  </div>
+  <div class="chart">
+   <h3>Views of the top 10 reels (millions)</h3>
+   <div id="bars"></div>
+   <p class="note">Striped bars: AI-generated or likely rendered fantasy content.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll">
+ <a href="#formula">Formula</a><a href="#patterns">Patterns</a><a href="#videos">20 reels</a><a href="#pages">10 pages</a><a href="#playbook">Template</a><a href="#method">Method</a><a href="#uae">UAE</a><a href="#taamir">Taamir formula</a>
+</nav>
+<div class="cmbar" id="cmbar"><b>Comments</b><span id="cmcount">No comments yet</span><button type="button" id="cmjump" class="ghost">Go to first comment</button><button type="button" id="cmcopy">Copy all comments</button><span id="cmmsg" role="status"></span><span id="cmmode"></span><textarea id="cmout" hidden readonly aria-label="All comments as text"></textarea></div>
+
+<section class="band" id="formula"><div class="in">
+ <h2>The winning formula</h2>
+ <p>"Before → process → after" is the strongest format in this niche, but on its own it explains only 8 of the 20 reels. The formula below fits all 20.</p>
+ <p class="eq"><em>Tension</em> in the first second + a satisfying <em>payoff</em> + an <em>engagement trigger</em></p>
+ <div class="fx">
+  <div><b>1 · Tension (0–2 s)</b><p>Something the viewer needs resolved: a problem ("Why does this room look cheap?"), curiosity ("These leaves are cement?"), a dream (a secret room), fear (stairs with no railing) or controversy (a purple house).</p></div>
+  <div><b>2 · Payoff</b><p>The answer to that tension. Before → process → after is the best tool here, but a practical tip, a reveal or a tour can also deliver it.</p></div>
+  <div><b>3 · Engagement trigger</b><p>A reason to act: an open question ("What do you think?"), a divisive choice, specs worth saving, or a comment keyword ("Comment LINK").</p></div>
+ </div>
+ <div class="fx">
+  <div><b>Show the "after" first</b><p>Many hits tease the finished result for a second or two, then cut back to the "before". Viewers stay to see how it got there.</p></div>
+  <div><b>Keep the process fast</b><p>The build is a quick montage or a timelapse with real sound (ASMR), never a slow tutorial.</p></div>
+ </div>
+ <h3 style="margin-top:28px">How the 20 reels fit</h3>
+ <p class="minor">All 20 have a tension, a payoff and a trigger. Full before → process → after: 8 · partial (before/after or reveal only): 8 · none (tip, tour or mood): 4. Based on each reel's hook, caption and the analysis in this report.</p>
+ <div class="tw"><table class="ftab"><thead><tr><th>#</th><th>Page</th><th>Tension</th><th>Payoff</th><th>Trigger</th><th>B→P→A</th></tr></thead><tbody><tr><td>1</td><td>@theaverycottage</td><td>Dream: a secret room for her daughter</td><td>Before → process → after</td><td>Emotional share</td><td><span class="fit f">Full</span></td></tr><tr><td>2</td><td>@r.k.house.transformation</td><td>Impossible: bare concrete to a rooftop oasis</td><td>Before → process → after</td><td>Wow, share</td><td><span class="fit f">Full</span></td></tr><tr><td>3</td><td>@furkanozlermimarlik</td><td>Curiosity: a wordless "Before | After"</td><td>Before → after (no process)</td><td>Rewatch</td><td><span class="fit p">Partial</span></td></tr><tr><td>4</td><td>@fast_buildsx</td><td>Problem: an empty, unused corner</td><td>Before → process → after</td><td>Save</td><td><span class="fit f">Full</span></td></tr><tr><td>5</td><td>@axel_stone0</td><td>Satisfaction: a build from nothing, ASMR</td><td>Process timelapse → result</td><td>Rewatch</td><td><span class="fit f">Full</span></td></tr><tr><td>6</td><td>@fast_buildsx</td><td>Curiosity: "leaves made of cement?"</td><td>Process → result</td><td>Save, try it</td><td><span class="fit f">Full</span></td></tr><tr><td>7</td><td>@demade_space</td><td>Problem: dusting protruding moulding</td><td>Practical tip, no transformation</td><td>Save, share</td><td><span class="fit n">None</span></td></tr><tr><td>8</td><td>@shura.design.studio</td><td>Contrarian: trendy is not practical</td><td>Practical tip, no transformation</td><td>Save, share</td><td><span class="fit n">None</span></td></tr><tr><td>9</td><td>@realestate_with_julia</td><td>Fear: stairs with no railing</td><td>Before → after</td><td>Safety debate in comments</td><td><span class="fit p">Partial</span></td></tr><tr><td>10</td><td>@easley_amy</td><td>Controversy: refusing neutral paint</td><td>Result + opinion</td><td>Comments split</td><td><span class="fit p">Partial</span></td></tr><tr><td>11</td><td>@theaverycottage</td><td>Curiosity: a finished cottage kitchen</td><td>Reveal only</td><td>Open question</td><td><span class="fit p">Partial</span></td></tr><tr><td>12</td><td>@easley_amy</td><td>Controversy: a purple Victorian tower</td><td>Before → after</td><td>"What do you think?"</td><td><span class="fit p">Partial</span></td></tr><tr><td>13</td><td>@ruizrenovations</td><td>Bold choice: an all-emerald bathroom</td><td>Reveal</td><td>Comments</td><td><span class="fit p">Partial</span></td></tr><tr><td>14</td><td>@casa.angelie</td><td>Relatable problem: a rental kitchen</td><td>Before → process → after</td><td>Save</td><td><span class="fit f">Full</span></td></tr><tr><td>15</td><td>@aiiramstudio</td><td>Diagnosis: "Why does this room look cheap?"</td><td>Problem → 6 fixes → result</td><td>Save</td><td><span class="fit f">Full</span></td></tr><tr><td>16</td><td>@realestate_with_julia</td><td>Dream: living in a luxury home</td><td>Tour, after only</td><td>Share, tag</td><td><span class="fit n">None</span></td></tr><tr><td>17</td><td>@apriljoy_ful</td><td>Big transformation: backyard and pool</td><td>Mostly after + exact specs</td><td>Save (specs)</td><td><span class="fit p">Partial</span></td></tr><tr><td>18</td><td>@alexandralevyinteriors</td><td>Mood: dark, dramatic decor</td><td>Aesthetic, after only</td><td>"Comment SHOP"</td><td><span class="fit n">None</span></td></tr><tr><td>19</td><td>@curbflow0</td><td>Story: "My neighbor made fun of me…"</td><td>Story + before → process → after</td><td>Comments</td><td><span class="fit f">Full</span></td></tr><tr><td>20</td><td>@delancey.diy</td><td>Regret: "Why did I wait so long?"</td><td>Hack → result</td><td>"Comment easy"</td><td><span class="fit p">Partial</span></td></tr></tbody></table></div>
+</div></section>
+
+<section class="band" id="patterns"><div class="in">
+ <h2>Six reasons these videos went viral</h2>
+ <p>Almost every reel in this report uses at least one of these patterns. The second one spread across many languages in 2026: Korean, Arabic, Dutch, Portuguese, German and Indonesian.</p>
+ <div class="pat" id="pat"></div>
+</div></section>
+
+<section class="band" id="videos" style="padding-top:0"><div class="in">
+ <h2>20 viral reels and why they worked</h2>
+ <p>"Multiplier" means reel views divided by the page's followers. Anything above 50× means the algorithm pushed the video far beyond the page's own audience.</p>
+ <div class="vids" id="vids"></div>
+</div></section>
+
+<section class="band" id="pages" style="padding-top:0"><div class="in">
+ <h2>10 successful pages and their repeating formula</h2>
+ <p>"Median views" comes from roughly the last 30 reels on each page. It shows how a page usually performs, not just its one exceptional hit. Bios are condensed from the profile header.</p>
+ <div class="pages" id="pgs"></div>
+</div></section>
+
+<section class="band" id="playbook" style="padding-top:0"><div class="in">
+ <h2>The shared template behind the winning reels</h2>
+ <p>Most videos above follow these four steps:</p>
+ <div class="steps">
+  <div><b>Seconds 0–2</b>An ugly "before" or a challenging line on screen: "Why does this room look cheap?"</div>
+  <div><b>Middle</b>A fast, satisfying process: tearing out, painting, caulking, installing. No extra talking, just room sound or a trending track.</div>
+  <div><b>Ending</b>The "after" with a slow camera move and warm light, held to the very end so the reel gets watched all the way through.</div>
+  <div><b>Caption</b>A question, or a comment keyword (LINK, SHOP, easy) that drives comments and affiliate sales.</div>
+ </div>
+ <p class="minor" style="margin-top:16px">Pages that perform consistently well (theaverycottage, delancey.diy, apriljoy_ful) have one house and one story, and the audience follows the project's progress. Pages with just one explosive video (furkanozlermimarlik, demade_space, shura.design.studio) usually have low median views.</p>
+</div></section>
+
+<section class="band" id="uae"><div class="in">
+ <h2>UAE edition: what goes viral in Dubai and the Emirates</h2>
+ <p>The same research, repeated for pages based in the UAE (any language). A reel counts as viral here if it has more than 300K views, or at least 10× the page's followers. All 20 reels below come from UAE-based renovation, fit-out, interior and landscape pages and pass that bar. Real-estate agents' property tours were left out: this section is about making homes, not selling them.</p>
+ <div class="kpis ukp"><div><b>~935</b><span>UAE posts scanned</span></div><div><b>26</b><span>profiles checked</span></div><div><b>15.2M</b><span>top reel views</span></div><div><b>300×</b><span>top multiplier</span></div></div>
+
+ <h3 style="margin-top:30px">The big difference: trust and ideas beat transformation</h3>
+ <p>In the global set, "before → process → after" was the single strongest format. In the UAE it is the weakest. Only 3 of the 20 UAE reels use the full arc, and 9 use none of it. UAE viewers mostly want to <em>trust the workmanship</em> (pipes and wiring done perfectly, a home problem fixed) or <em>collect ideas</em> (one wall in ten versions, a prayer corner, a hidden detail). Watching a messy room become a nice one matters less.</p>
+ <p class="eq">The formula still holds: <em>Tension</em> + <em>Payoff</em> + <em>Trigger</em>. In the UAE the tension is usually <em>satisfaction</em>, <em>curiosity</em> or <em>fear</em>, not an ugly "before".</p>
+ <div class="fx">
+  <div><b>1 · Curiosity loops</b><p>One fixed frame where the design keeps changing: "One corner. Endless possibilities.", "One space. 10 ways to divide it.", six prayer niches in one bedroom. 4 of the 20 reels are short rendered loops that people rewatch and save.</p></div>
+  <div><b>2 · Trust through craft</b><p>Contractors win by filming what is normally hidden: laser lines, chased conduits, colour-coded pipes. BOKLY's "behind the walls" reels reach 7–15M views (three of them above 7M) and push a median of 192K.</p></div>
+  <div><b>3 · Sales triggers</b><p>Calls to action are lead generation, not affiliate links: "Send the word black out", "Send the word repeller", "Free site visit" with a phone number on screen.</p></div>
+ </div>
+
+ <h3 style="margin-top:28px">UAE vs global: six differences</h3>
+ <div class="fx">
+  <div><b>Contractors beat designers</b><p>The top 4 reels are site work (technical-24 15.2M, BOKLY 14.5M, 8.2M, 7.6M). Globally, finished-room reveals led; in Dubai, the hidden work and the repair are the show.</p></div>
+  <div><b>Small workshops can explode</b><p>A TV-unit maker with 6.8K followers hit 1.7M (251×) and a joinery page with 963 followers reached 289K (300×). Both used one clear blank-to-finished shot, and both look partly AI-generated.</p></div>
+  <div><b>Arabic wins with fear and fixes</b><p>technical-24 (571K) posts Gulf-dialect problem/solution reels with Arabic text on screen: "Why did the floor collapse?" got 15.2M views and 13K comments.</p></div>
+  <div><b>Short render loops for designers</b><p>Tia Interior's 6–10 second loops show one corner in 6–10 material versions. They are rewatched, so they spread (3–6M views). Most are 3D renders, not real sites.</p></div>
+  <div><b>Night and light</b><p>Night exteriors, LED coves, fire bowls and pools at dusk dominate. Light sells the luxury more than the materials do.</p></div>
+  <div><b>Expat creators, English captions</b><p>Iranian, Chinese, Indian and Arab-run businesses lead the niche. Captions are English for design and fit-out, Gulf Arabic for home services. Persian-language pages stayed small.</p></div>
+ </div>
+
+ <h3 style="margin-top:28px">How the 20 UAE reels fit the formula</h3>
+ <p class="minor">All 20 have a tension, a payoff and a trigger. Full before → process → after: 3 · partial (process only, or an after with the change explained): 8 · none (tour, mood, loop or tip): 9. Based on each reel's frames, on-screen text and caption.</p>
+ <div class="tw"><table class="ftab" id="uftab"><thead><tr><th>#</th><th>Page</th><th>Tension</th><th>Payoff</th><th>Trigger</th><th>B→P→A</th></tr></thead><tbody></tbody></table></div>
+
+ <h3 style="margin-top:34px">20 viral UAE reels and why they worked</h3>
+ <p>"Multiplier" is reel views divided by the page's followers.</p>
+ <div class="vids" id="uvids"></div>
+
+ <h3 style="margin-top:34px">10 successful UAE pages and their repeating formula</h3>
+ <p>"Median views" comes from the reels visible on each page's Reels tab (25–92 reels per page).</p>
+ <div class="pages" id="upgs"></div>
+
+ <h3 style="margin-top:34px">A UAE template</h3>
+ <div class="steps">
+  <div><b>Seconds 0–2</b>A fear, curiosity or satisfaction opener: a cracked floor, a bird nest in a facade, a laser line on bare concrete, one wall about to change.</div>
+  <div><b>Middle</b>Either fast, clean craftwork with real sound, or a fixed frame where the design changes every second.</div>
+  <div><b>Ending</b>The money shot: finished pipework, a lit niche, a fixed problem. Keep it short (under 25 s) unless it is a full site process.</div>
+  <div><b>Caption</b>A keyword call to action ("black out", "repeller") or a free site visit with a phone number. In Arabic for services, English for everything else.</div>
+ </div>
+ <p class="minor" style="margin-top:16px"><b>UAE method:</b> Data collected on 20–21 December 2026, directly from Instagram in Chrome. Keyword searches in English and Arabic (Dubai interior design, Dubai villa renovation, fit out Dubai, Abu Dhabi villa renovation, Sharjah interior design, Dubai kitchen/bathroom renovation, تصميم داخلي دبي, ترميم فلل, ديكور دبي and more) returned about 935 posts. 26 profiles were then read on their Reels tab. Pages were kept only if the profile shows a UAE base (location, phone code or bio). Excluded after checking: homeprojectllc (USA), siminfaridfar (freelancer, not UAE-based), decor_by_reem6 (Lebanon), eng_shahab_albalushi (Oman), mubar.ak2211 (Saudi Arabia) and several Saudi, Iraqi, Qatari, Turkish and US accounts that appeared in UAE searches. technical-24 serves several Gulf countries, but its website is mostly about the UAE (Dubai, Sharjah). Real-estate agents (property tours, broker skits, project models) were removed from this section on purpose, even when they had bigger numbers. "Likely rendered" and "Likely AI video" are our judgement from the frames.</p>
+</div></section>
+
+<section class="band" id="taamir"><div class="in">
+ <h2>For Taamir: what wins in the UAE, and what to borrow from the world</h2>
+ <p>Both studies point to the same skeleton (tension, payoff, trigger), but they fill it differently. Globally, people share a dream or a story about a home. In the UAE, people watch to <em>trust the work</em> and to <em>fix a problem in their own home</em>. A renovation company in Dubai should build on the UAE side and borrow the global side's strongest payoff: the full before → process → after.</p>
+ <p class="eq">Taamir formula: a <em>real UAE home problem</em> in 2 s + <em>proof of the hidden work</em> + a <em>lit "after"</em> held to the end + a <em>lead keyword</em></p>
+
+ <h3 style="margin-top:28px">Global vs UAE, side by side</h3>
+ <div class="tw"><table class="ftab cmp-t"><thead><tr><th>Dimension</th><th>Global (20 reels)</th><th>UAE (20 reels)</th><th>What it means for Taamir</th></tr></thead><tbody>
+  <tr><td>Who wins</td><td>Creators with one house and one story (theaverycottage, delancey.diy), plus rendered or AI fantasy builds</td><td>Contractors and service companies that film real site work (BOKLY, technical-24), plus designers' render loops</td><td>Be the contractor on camera, not a decor creator. The site is the content.</td></tr>
+  <tr><td>Full before → process → after</td><td>8 of 20, the top format (429M, 381M)</td><td>3 of 20; process-only and idea loops lead</td><td>Use the full arc for big jobs; use process-only for MEP, waterproofing and fixes.</td></tr>
+  <tr><td>Tension</td><td>Dream, controversy, everyday pain ("you'll be cleaning it for life")</td><td>Satisfaction, fear of damage, curiosity ("Why floors collapse suddenly")</td><td>Open on a problem a Dubai owner fears: cracks, leaks, AC mould, heat, dust.</td></tr>
+  <tr><td>Trigger</td><td>"Comment LINK / SHOP / easy": affiliate sales</td><td>"Send the word black out / repeller", free site visit + phone: leads</td><td>Every reel ends on a keyword that starts a quote conversation.</td></tr>
+  <tr><td>Language</td><td>English or no words at all</td><td>English for design and fit-out; Gulf Arabic for home services</td><td>English captions, plus an Arabic line on screen for service reels.</td></tr>
+  <tr><td>Consistency</td><td>fast_buildsx: 1.5M median from 127 posts, one recipe</td><td>BOKLY: 192K median from 103 posts, one recipe</td><td>Pick 3–4 fixed formats and repeat them; one-off ideas make one-hit pages.</td></tr>
+  <tr><td>What fails</td><td>Pages with one explosive video and a low median</td><td>After-only tours with no hook (dubai_fast_renovation: 1.2M once, 1.2K median now)</td><td>Never post a finished-room tour without a hook line and a call to action.</td></tr>
+  <tr><td>Rendered / AI</td><td>Several top reels are AI or rendered (axel_stone0, curbflow0)</td><td>4 rendered, 3 likely AI (Nexa 251×, classical_furniture 300×)</td><td>Real footage is Taamir's edge. Use renders only as labelled design options.</td></tr>
+ </tbody></table></div>
+
+ <h3 style="margin-top:30px">What to borrow from each side</h3>
+ <div class="fx">
+  <div><b>From the UAE</b><p>Film what is normally hidden (laser lines, conduits, waterproofing) with real site sound. Explain a home problem and its cause before the fix. Name the community (The Meadows, Palm Jumeirah). End with a keyword or a free site visit.</p></div>
+  <div><b>From the world</b><p>Tease the "after" first, then cut back to the "before". Keep the process a fast montage. Give one practical, save-worthy rule ("Don't build this"). One recurring face makes people follow the company, not just the room.</p></div>
+  <div><b>Avoid</b><p>Real-estate style villa tours (they sell property, not renovation), AI fantasy builds presented as real work, slow after-only walk-throughs, and affiliate-style "Comment LINK" calls with nothing to sell.</p></div>
+ </div>
+
+ <h3 style="margin-top:30px">Five repeatable Taamir formats</h3>
+ <div class="pat tf">
+  <div><b>1 · Behind the walls</b><p>First-fix MEP, chasing, waterproofing, levelling, in 20–40 s of clean craft with site sound. Proof: BOKLY's three reels at 7.6–14.5M and a 192K median.</p></div>
+  <div><b>2 · Why did this happen?</b><p>A crack, a leak, a mouldy AC duct: cause → fix → "Send the word FIX". Arabic line on screen. Proof: technical-24's floor reel at 15.2M with 13.2K comments.</p></div>
+  <div><b>3 · 30-second transformation</b><p>Flash the after, then before → fast process → lit after held to the end. Proof: the top global reels (429M, 381M) and the UAE blank-wall reels (Nexa 251×, ar_sabir).</p></div>
+  <div><b>4 · Don't build this in Dubai</b><p>One rule per reel for sun, dust, humidity and cleaning. Proof: demade_space (50.2M) and the Arabic shura.design.studio tip (43.7M, 2,033×).</p></div>
+  <div><b>5 · One wall, five options</b><p>A fixed frame where a client's feature wall or kitchen changes every second, ending with "Which one would you pick?". Proof: Tia's loops at 3.4–6.3M.</p></div>
+ </div>
+
+ <h3 style="margin-top:30px">The Taamir reel, second by second</h3>
+ <div class="steps">
+  <div><b>Seconds 0–2</b>The problem or the after: a crack, a leak, a bare wall, with one line in English and Arabic ("Why is this wall sweating?").</div>
+  <div><b>Seconds 2–20</b>Fast real process with site sound: demolition, laser lines, pipes, tiling. No talking head, no stock music over the work.</div>
+  <div><b>Seconds 20–30</b>The lit "after" (LED coves, dusk light), a slow camera move, held to the very last frame.</div>
+  <div><b>Caption</b>Community name + what was done + "Send the word RENO for a free site visit" + WhatsApp number.</div>
+ </div>
+ <p class="minor" style="margin-top:16px">Built from the 40 reels and 20 pages above; the proof numbers are the views and multipliers shown in this report. Formats 4 and 5 are adapted from global and design reels, so they are untested for a contractor in the UAE: treat them as experiments and keep the ones that pass 10× followers.</p>
+</div></section>
+<footer class="band" id="method"><div class="in">
+ <p><b>Method:</b> Data was collected on 20 December 2026, directly from Instagram in Chrome. First came keyword searches for home renovation, interior design, before and after renovation, house exterior design, kitchen remodel and diy home makeover (about 570 posts). Then each page's Reels tab was read. View counts are Instagram's own rounded figures. For three older reels whose views were not visible on the page grid, likes are shown instead. The "AI-generated" tag is used only where Instagram itself labels the profile "AI-generated profile". "Likely rendered" is our judgement from the content.</p>
+</div></footer>
+
+<script>
+{
+const pats=[
+ ["Before/after transformation","Raw concrete or a tired room turns into a luxury result. Viewers wait for the \"after\", so they finish the video and often replay it."],
+ ["Practical, low-maintenance design","\"Don't build this, you'll be cleaning it for life.\" Everyone has this daily pain, so viewers send the reel to a partner or their designer."],
+ ["Divisive opinion","Dark paint, a purple tower, \"I won't paint it neutral.\" Half the audience disagrees, and that pushes comments into the tens of thousands."],
+ ["Identity and personal story","A mom who builds it herself, a widow who remarried, a single woman living alone in NYC. People follow the person, not the house."],
+ ["AI-made fantasy builds","An underground airplane home, a concrete-pipe tiny house. Huge views and low trust. The money comes from selling courses on making these videos."],
+ ["Comment-keyword CTA","\"Comment LINK.\" The comments lift the reel in the algorithm, and an automatic DM delivers the shopping link."]
+];
+// [handle, code, views M, followers M, hook, why, tag]
+const V=[
+ ["theaverycottage","DY5xwORpp-A",429,2.8,"A secret attic room for her daughter. Caption only: \"Yes I can ✨\"","A mom who builds it herself, plus a \"secret room\" that is everyone's childhood dream. 35.3M likes and 255K comments.",""],
+ ["r.k.house.transformation","DYhSxQJyGfQ",381,0.515,"\"From bare concrete to a luxury rooftop oasis\"","A city rooftop transformation with fantasy visuals. The result looks impossible but beautiful. 740× multiplier.","r"],
+ ["furkanozlermimarlik","CyL7mefNjF2",134,0.0917,"\"Before | After\", with no words at all","A clean before/after transition from a small Turkish architecture office. With no language barrier it went global: 1,460× its followers.","r"],
+ ["fast_buildsx","Ddu1JKXgpIN",119,1.3,"\"This empty corner needed something special\"","An unused corner becomes a cozy nook. A universal problem, a satisfying build and a \"wow\" ending.","r"],
+ ["axel_stone0","Df2xdvYO2Us",63,0.659,"Construction timelapse with ASMR sound","Fully AI-generated. The timelapse and build sounds keep people watching and replaying.","ai"],
+ ["fast_buildsx","DXUwHZAkX2P",54.4,1.3,"\"You won't believe these leaves are made of cement\"","A garden DIY with a \"you won't believe it\" hook: curiosity plus something viewers can copy at home.","r"],
+ ["demade_space","Db7VGp6CBUd",50.2,0.0644,"\"Pick protruding moulding and you'll be dusting it for life\"","A Korean design studio with a practical tip about the pain of cleaning. 780× its followers.",""],
+ ["shura.design.studio","DfvMqsPoIqZ",43.7,0.0215,"\"A trendy design isn't always a practical one!\" (Arabic)","Small details that cut cleaning time, from a 21K page. 2,033× multiplier, the highest in this list.",""],
+ ["realestate_with_julia","DcSD3Tcs_zy",41,0.0881,"\"scary stairs 😬 Before & After 😬\"","A Dallas realtor. Floating stairs with no railing create fear and start a safety debate in the comments.",""],
+ ["easley_amy","Dfe7XCZxase",38.4,0.184,"\"Respectfully I'm not painting my old home colors that I think the next owners would approve of\"","A stand against neutral paint splits the audience and drives comments.",""],
+ ["theaverycottage","Df_wY_GJq-B",16,2.8,"\"What else should we add?\"","A cottage kitchen with an open question in the caption. Drives comments, plus a Home Depot sponsorship.",""],
+ ["easley_amy","DPEZ-7jkUIk",9.6,0.184,"\"Our 1890 brick Victorian tower needed something bold and I chose purple\"","A bold color plus \"What do you think?\" 16.5K comments, most of them disagreeing.",""],
+ ["ruizrenovations","C3sn5r0AidK",7.6,0.0419,"\"BIG BATHROOM REVEAL\": emerald green tile on all four walls","A real contractor's bathroom reveal built around one signature color. 181× its followers.",""],
+ ["casa.angelie","Da0hwkoTG_m",7.4,0.065,"\"The entire process of my NYC apartment kitchen makeover\"","A no-demolition makeover in a rental. Renters see themselves in it.",""],
+ ["aiiramstudio","DeqADrequb7",6.4,0.288,"\"Why does this living room look cheap?\" Same room, same furniture, no renovation, 6 changes","A diagnostic question hook plus a free fix. AI-labelled page that sells online room styling.","ai"],
+ ["realestate_with_julia","DZ4611uMPCF",17.3,0.0881,"\"Imagine living every day in your dream home\"","A luxury home tour that sells the fantasy. 2.06M likes for a local realtor.",""],
+ ["apriljoy_ful","DWaEi83j3di",null,1.6,"\"Backyard Transformation Details\": pool, patio, balcony","10.3M likes (views not shown on the grid). The caption lists exact brands, colors and sizes, so people save it.",""],
+ ["alexandralevyinteriors","DdgvwADxnPn",null,0.535,"\"Let the healing begin. ✨\" Moody, dramatic decor","7.39M likes (views not shown on the grid). A moody aesthetic plus \"Comment SHOP\" for product links.",""],
+ ["curbflow0","DfvsAJExDxY",null,0.397,"\"My neighbor was making fun of me… so I built my dream home right next to his!\"","2.17M likes. A revenge story plus a build. Fully AI-generated.","ai"],
+ ["delancey.diy","DdxLOCmOPas",4.4,1.2,"\"Why did I wait so long to do these? Comment 'easy' for the links\"","A simple home hack with a note of regret, plus a comment keyword for affiliate sales.",""]
+];
+// [handle, name, category, followers, following, posts, median, bio, bio links, topic, formula, why, top reels [code, views]]
+const P=[
+ ["theaverycottage","Laura Avery | DIY & Home","No category shown","2.8M","1,060","477","1.5M","Bringing old cottage charm back to life. Follow our journey renovating our 1930's country cottage.","shopmy.us/theaverycottage + 7 more",
+  "A mom renovating a 1930s country cottage room by room, in a cottagecore style.",
+  "A fast montage of her doing the work herself, then a soft reveal. Short captions or an open question (\"What else should we add?\"), plus \"Comment LINK\" for product links.",
+  "A woman doing \"men's\" building jobs herself, the cottage dream, and one house that viewers follow over time. Regular sponsor: Home Depot.",
+  [["DY5xwORpp-A","429M"],["Df_wY_GJq-B","16M"],["DOONQm7kZpJ","8.8M"]]],
+ ["studiomcgee","Studio McGee","Interior Design Studio","4M","2,883","6,643","308K","Design house rooted in modern tradition. Shop @mcgeeandco · SLC flagship store · See us on YouTube · Netflix's Dream Home Makeover.","mcgeeandco.com + 4 more",
+  "An interior design studio with its own home-goods brand and a Netflix series.",
+  "Slow, styled pans through finished rooms, seasonal styling (Christmas) and short design tips. Captions explain the color and style choices.",
+  "A trusted brand with one consistent taste (\"modern tradition\"). The feed works as a shop window for McGee & Co, at high volume (6,600+ posts).",
+  [["DgXrUemhG5u","1.2M"],["Df97YnWD_zq","961K"],["DfX4HmAkwbY","772K"]]],
+ ["delancey.diy","DeLancey Carson | Real, Relatable Home","No category shown","1.2M","1,280","853","292K","DIY your outdated house ➡️ dream home. I'm DeLancey: mom x3, 80s house, self-taught DIYer. 📍 ATL 'burbs.","linktr.ee/DeLancey.DIY",
+  "Turning an outdated 1980s house into a dream home on a budget.",
+  "A cheap hack or small project, then the result, then \"Comment easy / LINK\". A friendly, relatable tone.",
+  "A \"you can do this too\" promise on a small budget. One-day projects viewers actually copy, and affiliate income from every video.",
+  [["DfAn2YFK4Wy","6.2M"],["DdxLOCmOPas","4.4M"],["Dbta9glqVrN","2.1M"]]],
+ ["apriljoy_ful","April McCook-Macango","No category shown","1.6M","2,445","1,123","≈550K","Life & after loss · blended family of 7 · renovating our sweet '04 🏡 · home styling • recipes • fashion.","shopltk.com/explore/apriljoy_ful + 10 more",
+  "Lifestyle plus the renovation of a 2004 house, wrapped in a widow-to-wife life story.",
+  "Big transformations (backyard, pool) with captions that list exact brands, paint colors and sizes, alongside dupes and decor.",
+  "A real life story that keeps viewers emotionally invested. Reference captions get saved. Income comes from LTK.",
+  [["DgVzIj1yTsR","8.3M"],["Df_dJjwOjm1","5.2M"],["DgHP7mxB9Rc","4.4M"]]],
+ ["fast_buildsx","Fast BuildsX","No category shown","1.3M","2","127","1.5M","◈ Where Imagination Meets Creativity · ✦ Concept & Creative Direction by Kashif Iqbal · fastbuildsx@gmail.com","linktr.ee/fastbuildsx · YouTube · TikTok · Facebook",
+  "Creative build ideas for corners, yards and gardens.",
+  "A \"You won't believe…\" or \"This empty corner…\" title, then a wordless build, then a stunning result. Cross-posted to YouTube, TikTok and Facebook.",
+  "Every video is a standalone idea that needs no language. Very consistent: 1.5M median views from only 127 posts. Likely rendered or AI-made, though not labelled.",
+  [["Ddu1JKXgpIN","119M"],["DXUwHZAkX2P","54.4M"],["Dew8s58jc8a","40.6M"]]],
+ ["havenhaus_1","Haven Haus","No category shown","1.8M","3","601","1.7–5.6M (top recent)","2D & 3D Interior & Architectural Design · From $30/m² · \"Order your dream home design\".","YouTube · Snapchat · TikTok · Facebook (highlights)",
+  "A 2D/3D design studio selling designs from $30/m².",
+  "A rendered animation of one practical idea: a balcony cabinet, a raised washing machine, a multi-use small bedroom. Question captions (\"Why not raise the washing machine?\").",
+  "Function before beauty. Each video solves a housekeeping problem, gets shared, and brings in design orders.",
+  [["DfmJVVpp9oR","5.6M"],["DghbROqBl2l","3.1M"],["Dfv2kGpNP8X","2.6M"]]],
+ ["alexandralevyinteriors","Alexandra Levy","No category shown","535K","193","377","≈165K","Interiors for the bold & unapologetically dramatic. Turning my childhood house into our forever home 🏡","linktr.ee/alexandralevy_interiors + 2 more",
+  "Dark, dramatic interiors in the house she grew up in.",
+  "Cinematic, dark shots with short, provocative captions (\"He should know better.\") and \"Comment SHOP\".",
+  "A look you can recognise at a glance. Viewers love it or hate it, and the product links sell directly.",
+  [["Dfe_QE4RJGy","4.1M"],["DgAgafMCMU0","4M"],["DfkLVNUx7Qp","3.4M"]]],
+ ["easley_amy","Amy Easley","Digital creator","184K","57","429","n/a (hits 4–38M)","Restoring our 1890 brick Victorian into our Dark Victorian Dream Home 🥀🕰️ · Dramatic before/afters · 📍 MO","linktr.ee/amyeasley",
+  "Restoring an 1890 brick Victorian into a dark Victorian dream home.",
+  "A dramatic before/after, a bold color choice and \"What do you think?\". She answers critics in the next video.",
+  "Deliberate controversy. Colors half the audience dislikes bring comments in the tens of thousands and lift a small page to millions of views.",
+  [["Dfe7XCZxase","38.4M"],["DPEZ-7jkUIk","9.6M"],["DQEwmzfkT0D","8.2M"]]],
+ ["aiiramstudio","Aiiram Studio | Room Makeovers","AI-generated profile","288K","24","96","59K","Room makeovers without renovation ✨ · Online room styling worldwide · Brand collab: by email","studio link (Tripo3D)",
+  "Room makeovers through styling only, with no renovation.",
+  "\"Why does this room look cheap?\", then the same room with a few styling changes, then the result. Sells online styling.",
+  "A diagnostic hook that makes viewers worry about their own home, a no-cost promise, and fast AI production.",
+  [["DgFrxuyBNix","17.4M (collab with @theminimalists)"],["DeqADrequb7","6.4M"],["Df_K1bDKFxN","446K"]]],
+ ["casa.angelie","Angelie • NYC apartment decor","No category shown","65K","349","176","38K","Turning my 600 sq ft rental into a home 💕 · seen on @apartmenttherapy · apartment DIYs · life in late 20s · solo living.","Highlights: Bedroom · Kitchen · Dining room · Bathroom",
+  "Turning a 600 sq ft NYC rental into a real home.",
+  "Renter-friendly DIY process, single life at 29, apartment tours.",
+  "A clear identity (\"living alone\") that draws same-age viewers, and projects renters are actually allowed to do.",
+  [["Da0hwkoTG_m","7.4M"],["DePepCWzuf1","3M"],["DVB3rA4jgrL","1.8M"]]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MUTE=[1,9,10,11,17],vf=(v,i)=>"videos/"+String(i+1).padStart(2,"0")+"_"+v[0].replace(/\./g,"-")+"_"+v[1]+".mp4";
+const reel=c=>"https://www.instagram.com/reel/"+c+"/",prof=h=>"https://www.instagram.com/"+h+"/";
+const fol=m=>m>=1?m+"M":Math.round(m*1000*10)/10+"K";
+const top10=V.filter(v=>v[2]).sort((a,b)=>b[2]-a[2]).slice(0,10),max=top10[0][2];
+document.getElementById('bars').innerHTML=top10.map(v=>`<div class="row"><span class="n">${v[0]}</span><span class="bar"><i class="${v[6]?'ai':''}" style="width:${v[2]/max*100}%"></i></span><span class="v">${v[2]}M</span></div>`).join('');
+document.getElementById('pat').innerHTML=pats.map(p=>`<div><b>${p[0]}</b><p>${p[1]}</p></div>`).join('');
+document.getElementById('vids').innerHTML=V.map((v,i)=>{const r=v[2]?Math.round(v[2]/v[3]):null;const tg=v[6]==='ai'?'<span class="tag">AI-generated</span>':v[6]==='r'?'<span class="tag">Likely rendered</span>':'';return `<article class="card"><div class="top"><span class="rk">${i+1}</span><a class="h" href="${prof(v[0])}">@${v[0]}</a></div><div class="nums">${v[2]?`<span><b>${v[2]}M</b> views</span><span><b>${r.toLocaleString('en')}×</b> multiplier</span>`:'<span>Views not shown</span>'}<span>${fol(v[3])} followers</span></div>${tg?`<div>${tg}</div>`:''}<div class="hook">${esc(v[4])}</div><p class="why">${esc(v[5])}</p><video class="clip" src="${vf(v,i)}" controls playsinline preload="metadata"></video>${MUTE.includes(i+1)?'<div class="mute">No audio track in Instagram\'s file</div>':''}<a class="ig" href="${reel(v[1])}" target="_blank" rel="noopener">Open on Instagram ↗</a></article>`}).join('');
+document.getElementById('pgs').innerHTML=P.map((p,i)=>`<div class="pg"><div class="side"><h3>${i+1}. ${esc(p[1])}</h3><div class="hd">@${p[0]} · ${esc(p[2])}</div><div class="stats"><div><b>${p[3]}</b><span>followers</span></div><div><b>${p[5]}</b><span>posts</span></div><div><b>${p[4]}</b><span>following</span></div></div><p class="meta"><em>Median reel views:</em> ${esc(p[6])}</p><p class="meta"><em>Profile:</em> <a class="url" href="${prof(p[0])}">${prof(p[0])}</a></p><p class="meta"><em>Bio links:</em> ${esc(p[8])}</p></div><dl><dt>Bio</dt><dd class="bio">${esc(p[7])}</dd><dt>Topic</dt><dd>${esc(p[9])}</dd><dt>Repeating formula</dt><dd>${esc(p[10])}</dd><dt>Why it works</dt><dd>${esc(p[11])}</dd><dt>Top reels</dt><dd><ul class="tops">${p[12].map(t=>`<li><b>${esc(t[1].split(' ')[0])}</b><span><a class="url" href="${reel(t[0])}">${reel(t[0])}</a>${t[1].includes(' ')?' '+esc(t[1].slice(t[1].indexOf(' ')+1)):''}</span></li>`).join('')}</ul></dd></dl></div>`).join('');
+const UV=[
+ ["technical24gcc","DgzOBWzsmQb",15.2,0.571,"Arabic on screen: \"Why floors collapse suddenly\". A cracked, sunken tile floor.","Fear plus a mystery: the camera shows the damage before the cause. The caption explains soil washing out under the slab in Gulf dialect. 13.2K comments, mostly people sharing their own cracks.",""],
+ ["boklycontractordxb","DfkhT0lIQSY",14.5,0.179,"A worker traces arches with laser lines on bare concrete and cuts them into the wall.","Pure craft ASMR: laser lines, chasing, colour-coded red and blue pipes laid in perfect curves. The caption says \"Good renovation starts behind the walls\". Proof of quality is the sales pitch.",""],
+ ["boklycontractordxb","DfPmYzWIBdW",8.2,0.179,"A Chinese crew chases wall channels and fixes boxes. Real site sound, no talk.","The same recipe as #2, and it works again: the hidden MEP work most contractors never show. The caption names the team (\"BOKLY's Chinese team\") and lists the full turnkey service.",""],
+ ["boklycontractordxb","DcWE5arKl46",7.6,0.179,"\"Only for the few people\": marking lines on raw concrete, then a saw cuts the first chase.","Two minutes of first-fix work on a Palm Jumeirah fit-out: red conduits bent into curves, socket boxes, then a rainbow of blue and orange pipes. 333K likes and 2.9K comments. The third BOKLY reel above 7M with the same recipe.",""],
+ ["tia.interior.dubai","DctHWbfuuFy",6.3,0.263,"\"One corner. Endless possibilities.\" The same TV-wall corner shelf switches material every second.","A 10-second render loop: walnut, travertine, black marble, arched niches. Viewers rewatch to pick a favourite, and the caption asks \"Which design would you choose?\"","r"],
+ ["tia.interior.dubai","DctjdvxTnUq",4.1,0.263,"\"Luxury is in the layers.\" One dining room, and the feature wall behind the table keeps changing.","Under 6 seconds: diamonds, waves, fluted walnut, stacked panels, all with hidden LED. The table and chairs never move, so the eye goes straight to the wall. A loop people rewatch and save.","r"],
+ ["technical24gcc","DfmSsvWM8Sd",3.5,0.571,"Arabic: \"Why settle for ordinary curtains when you have this light-blocking fix?\"","Problem → product → result in 15 seconds: a blackout panel goes in and the room goes dark. Ends with \"Send the word black out for details\". 7K comments, mostly that keyword.",""],
+ ["tia.interior.dubai","DeKa96FyRDk",3.4,0.263,"\"One space. 10 ways to divide it.\" A partition changes every half second.","Only 6.5 seconds long, so it loops several times per view. Each loop shows wavy timber, fluted glass, circles and a lattice. A save-worthy catalogue disguised as a reel.","r"],
+ ["technical24gcc","DgpLsAhNuxX",2.7,0.571,"Arabic: \"The source of the dirt and the bad smell!\" A worker pulls bird nests out of a villa facade.","Disgust is the hook: nests and droppings come out in black bags, then the ledges are cleaned and fitted with bird spikes. Ends with \"Send the word 'repeller' for details\". 545 comments.",""],
+ ["behnazzaboli","DXM2MklIjFK",1.9,0.0753,"The designer stands under a giant, double-height door.","Scale is the hook: a tiny person against a huge entrance. Then a slow walk through a finished Dubai villa, ending on her hand over marble. Personal brand plus luxury detail.",""],
+ ["nexatvunits","DZFXhHTsU8b",1.7,0.006764,"A bare white wall. Two installers carry in a TV and the wall unit builds itself around it.","Blank wall → install → lit TV unit with glass shelves in 11 seconds, with \"Free site visit & consultation\" and a phone number on screen the whole time. 251× the page's 6.8K followers. The motion looks AI-generated.","g"],
+ ["dubai_fast_renovation","DDfksM7NvXO",1.2,0.0315,"A smooth glide through a finished apartment: LED coves, a curved TV wall.","After-only, with no text and only hashtags. Clean lighting and one continuous camera move carried it. It is two years old, and the page has not matched it since (median 1.2K).",""],
+ ["casavoguedxb","DePNF7siW8I",0.794,0.0163,"A bedroom corner, and a lit prayer niche appears in it.","Six bedrooms, six prayer corners: arched niches, Moroccan tile, green velvet, a rug on a raised step. A need few designers show, made beautiful. 49× the page's followers.","r"],
+ ["jmsrenovations","Dax1OaktcMg",0.721,0.0325,"Night opening: a fire bowl beside a lit pool.","\"Luxury outdoor living, reimagined\" in The Meadows: pergola, outdoor kitchen, pool at dusk. Resort living at home is a very Dubai dream.",""],
+ ["zahra_moravejnia","DdZLzxhu6GF",0.671,0.017,"\"Bathroom Design Trend 2026\". A hand pulls a hidden toilet-paper holder out of the wall.","A small, surprising detail (a concealed brush and holder) that people save for their own renovation. A trend label in the hook adds urgency.",""],
+ ["jmsrenovations","DannLlCNkjx",0.475,0.0325,"A slow pan along a travertine vanity in a renovated master bathroom.","\"A look inside this fully renovated master bathroom\" in The Meadows: carved stone sinks, lit niches, a towel on stone. After-only, no sound, but the material does the work.",""],
+ ["dubai_fast_renovation","C4iqNRctvvf",0.429,0.0315,"A worker on a ladder fixes padded panels behind a bare bed.","Process to after in 39 seconds: a padded headboard wall, a fluted panel and a round lit mirror turn a plain room into a hotel-style suite. The caption sells it to Airbnb hosts.",""],
+ ["zahra_moravejnia","DeWsPK8OmKn",0.332,0.017,"The designer walks through a renovated Dubai Land villa, explaining each change.","\"A smarter layout\": she shows the moved powder room, the opened kitchen and the stone feature. The finished space with the reasons behind it, so viewers learn something.",""],
+ ["ar_sabir","Dc3jWOLsKkH",0.305,0.0205,"A dirt yard with workers laying the first porcelain tiles.","A full before → process → after in 10 seconds: dirt, paving, a tree, then a fire pit at night. The caption says \"Save and send to someone who wants to transform their backyard\".","g"],
+ ["classical_furniture.dxb","Dg5ovsBxnlx",0.289,0.000963,"A raw shell with the text \"Have your kitchen & window?\"","Bare concrete → workers → a cozy kitchen with strawberries in a farmhouse sink. A 963-follower page reached 300× its size. The finished scenes look AI-generated.","g"]
+];
+const UFIT=[
+ ["Fear: a floor caving in","Cause explained","Comments: own cracks","n"],
+ ["Satisfaction: laser lines on bare walls","Process → neat pipework","Rewatch, trust","p"],
+ ["Satisfaction: hidden wiring work","Process → neat result","Rewatch, DM","p"],
+ ["Satisfaction: first-fix on the Palm","Process → rainbow pipework","Rewatch, trust","p"],
+ ["Curiosity: one corner, many looks","Material variations","\"Which would you choose?\"","n"],
+ ["Curiosity: one wall, many looks","Feature-wall variations","Rewatch, save","n"],
+ ["Problem: light through curtains","Install → dark room","\"Send black out\"","p"],
+ ["Curiosity: 10 ways to divide a room","10 partitions in 6 s","Save, pick one","n"],
+ ["Disgust: nests and a bad smell","Cleanup → spikes fitted","\"Send the word repeller\"","p"],
+ ["Scale: a person under a giant door","Luxury walk-through","Share","n"],
+ ["Blank wall","Install → lit TV unit","Phone on screen","f"],
+ ["Mood: a lit, finished apartment","After only","Hashtags only","n"],
+ ["Need: a prayer corner","6 niche designs","Save","n"],
+ ["Dream: resort living at home","Outdoor transformation","Save","p"],
+ ["Novelty: \"Trend 2026\" hidden holder","Detail demo","Save","n"],
+ ["Mood: a stone bathroom","After only","Save","n"],
+ ["Half-done bedroom","Install → hotel-style suite","Contact for Airbnb","p"],
+ ["Explainer: a smarter layout","After + what changed","Comments","p"],
+ ["Big change: dirt yard","Before → process → after","\"Save and send\"","f"],
+ ["Big change: raw shell","Before → process → after","Rewatch","f"]
+];
+const UP=[
+ ["boklycontractordxb","Dubai-BOKLY-fitout","Local service","179K","23","103","192K","All-Chinese professional team. Dubai turnkey house headquarters 🇦🇪. Full fit-out for villas, offices and apartments. One-stop construction. Emirates Hills E18, Dubai.","No link shown",
+  "A Dubai turnkey fit-out contractor run by a Chinese crew.",
+  "The same shot every time: bare concrete, laser lines, chasing, red and blue pipes laid in perfect curves, real site sound and no talking. Captions list the full service (design, approvals, MEP, furniture).",
+  "It turns the part of a renovation clients worry about most (what is behind the walls) into satisfying content. The highest median in the UAE set (192K) from only 103 posts.",
+  [["DfkhT0lIQSY","14.5M"],["DfPmYzWIBdW","8.2M"],["DcWE5arKl46","7.6M"],["DavUJ6pocMc","7.3M"],["Db3TmehIMo7","4.9M"]]],
+ ["tia.interior.dubai","Tia Interior Dubai","Interior Design Studio","263K","628","643","164K","Creating timeless luxury spaces. Custom interior designs. Dubai, UAE 🇦🇪. UAE-based projects only. Qusais, Dubai.","tiadecors.com",
+  "A Dubai interior studio posting mostly 3D visualisations of luxury rooms, wardrobes and feature walls.",
+  "Very short render loops (6–10 s): one fixed camera, and the design changes every second (materials, partitions, niches). Captions ask the viewer to choose.",
+  "Short loops plus a choice to make mean high rewatch and comment rates. Each reel is also a design catalogue that people save.",
+  [["DctHWbfuuFy","6.3M"],["DctjdvxTnUq","4.1M"],["DZnYK-TPw1d","3.5M"],["DeKa96FyRDk","3.4M"],["DeXCultPFX5","3M"]]],
+ ["technical24gcc","technical-24","Home services platform (GCC, mostly UAE)","571K","10","6,987","125K","An integrated technical services platform. Experts in installation and maintenance. Fast, effective solutions. (Bio in Arabic.)","technical-24.com + 2 more",
+  "A Gulf home-services company: repairs, installs, maintenance. Its website mostly targets the UAE (Dubai, Sharjah).",
+  "Arabic Gulf-dialect problem/solution reels with a white text box on screen: a home problem, the fix, then \"send the word X\" for details.",
+  "It speaks to homeowners in their own dialect about real problems (cracks, heat, leaks). Keyword CTAs create thousands of comments, which also count as leads.",
+  [["DgzOBWzsmQb","15.2M"],["DfmSsvWM8Sd","3.5M"],["DgpLsAhNuxX","2.7M"],["Dge38uZNKyr","2.7M"],["DhFlTOtoeF9","1.7M"]]],
+ ["behnazzaboli","Behnaz Zaboli","Personal blog","75.3K","1,484","265","19K","Architecture, interior design. Fit-out and project management. Designer and creator of luxury. Dubai 🇦🇪, Canada 🇨🇦.","No link shown",
+  "A Dubai luxury designer and fit-out manager who presents her own villa projects.",
+  "She walks through her finished projects in calm, slow shots, with close-ups of hands on stone and joinery. Highlights are named after projects (Khawaneej, Al Wasl, Jumeirah).",
+  "Personal-brand authority: the designer and the result appear in the same frame, which builds trust for high-budget clients.",
+  [["DXM2MklIjFK","1.9M"],["DemtKMdJC7T","271K"],["DXCe4vnIGkl","186K"],["DfAZY1At6VL","150K"],["DXZ09_koVrD","137K"]]],
+ ["zahra_moravejnia","Zahra Moravejnia","Architectural Engineer & Interior Architect","17K","2,685","527","9.5K","Architectural engineer and interior architect. 🇦🇪. Design studio and art studio accounts. Offices in Dubai Design District.","@zahra_moravejnia_design_studio",
+  "A Dubai interior architect who shows her own renovation projects (apartments in Downtown, villas in Dubai Land).",
+  "Two formats: small \"detail\" reels (a hidden holder, storage) with a trend label, and walk-throughs where she explains each layout change.",
+  "Useful, saveable ideas with a real project behind them. Several reels reach 20–40× her followers.",
+  [["DdZLzxhu6GF","671K"],["Db6exB6uTZa","469K"],["DeWsPK8OmKn","332K"],["DgXelPguGeC","297K"],["DcrUj49uP9h","292K"]]],
+ ["jmsrenovations","JMS RENOVATIONS","Construction Company","32.5K","1,949","411","5K","Crafting exceptional luxury residences. Strategic renovations for elite investors and end users. Dubai turnkey excellence.","jmsrenovations.com",
+  "A Dubai villa renovation company working in Arabian Ranches, Dubai Hills, The Meadows and similar communities.",
+  "Finished-project films, often at dusk: pools, pergolas, outdoor kitchens, lit facades. The community name is in the caption.",
+  "Outdoor \"resort at home\" projects are the most shareable part of a Dubai villa. Naming the community attracts owners nearby.",
+  [["Dax1OaktcMg","721K"],["DannLlCNkjx","475K"],["DdeYM15N1to","291K"],["DcO8noKN9PM","100K"]]],
+ ["casavoguedxb","Casa Vogue","Interior Design Studio","16.3K","99","475","3.7K","Interior design studio. Turning spaces into timeless luxury. Dubai. Free consultation booking.","Phone in bio (+971…)",
+  "A Dubai interior design studio posting visualised concepts for villas and apartments.",
+  "Short render montages around one idea per reel (a prayer room, a balcony, a bedroom), with a long, almost editorial caption about why the space matters.",
+  "It picks spaces Gulf clients care about but rarely see designed well, such as the prayer corner. Two reels passed 10× its followers (794K and 223K).",
+  [["DePNF7siW8I","794K"],["Dd8m1kZOdl4","223K"],["DeJYI86umbg","150K"],["DeD72ZyCL9H","146K"],["DelYVD3ColU","99.8K"]]],
+ ["ar_sabir","Sabir Shah","Landscape Company","20.5K","344","351","4.4K","Landscape architect, Dubai. Landscape design. Backyard landscape design. Dubai, UAE.","www.mydubaiplants.com",
+  "A Dubai landscape architect focused on villa backyards.",
+  "Short backyard transformations (often visualised): an empty yard → paving → planting → night lighting. Captions end with \"save and send\".",
+  "Backyards are the one villa space where a full transformation still reads instantly, even in 10 seconds.",
+  [["Dc3jWOLsKkH","305K"],["DdY_9XxsQh1","248K"],["DeYU5KGM-ud","127K"],["Dc-NBZqMQiT","113K"],["DdOssEsN3f8","84.3K"]]],
+ ["nexatvunits","Nexa TV Units","TV wall unit maker","6,764","9","61","5.6K","Modern TV wall units 🇦🇪. Custom LED and luxury designs. Free site visit and consultation. Ras Al Khor, Dubai.","Phone in bio (050…)",
+  "A Dubai joinery workshop that builds and installs custom TV wall units with LED.",
+  "One fixed wide shot of a living room: a bare wall becomes a lit TV unit, with \"Free site visit & consultation\" and the phone number on screen throughout.",
+  "A one-hit page: one reel at 1.7M (251× its followers), the rest around 5–18K. It shows how a single clear blank-wall-to-finished reel, with the offer always on screen, can pull a small workshop into millions of feeds.",
+  [["DZFXhHTsU8b","1.7M"],["DYhNN9uscjK","18.2K"],["DYo-138sZRp","14.5K"],["DYciisSsGF_","9,381"],["DYp9hROseEp","8,817"]]],
+ ["dubai_fast_renovation","Dubai fast renovation","Furniture / Interior / Renovation","31.5K","32","501","1.2K","Furniture, interior, renovation, furnishings, turnkey services.","dubaifastrenovation.com + 1 more",
+  "A Dubai turnkey apartment renovation and furnishing company (Palm, Paramount Tower).",
+  "Smooth after-only walk-throughs of finished apartments, with hashtags and no hook text.",
+  "A warning example: three hits from 2024 (1.2M, 429K, 282K) but a median of only 1.2K today. Without a hook or a trigger, after-only tours stopped travelling.",
+  [["DDfksM7NvXO","1.2M"],["C4iqNRctvvf","429K"],["C4K2qh-t10q","282K"],["Dc0BtCittLn","16.8K"],["DcI5PvtN0fP","8,715"]]]
+];
+const UMUTE=[15,16,19],uvf=(v,i)=>"videos-uae/"+String(i+1).padStart(2,"0")+"_"+v[0].replace(/\./g,"-")+"_"+v[1]+".mp4";
+const FIT={f:'<span class="fit f">Full</span>',p:'<span class="fit p">Partial</span>',n:'<span class="fit n">None</span>'};
+document.querySelector('#uftab tbody').innerHTML=UV.map((v,i)=>`<tr><td>${i+1}</td><td>@${v[0]}</td><td>${esc(UFIT[i][0])}</td><td>${esc(UFIT[i][1])}</td><td>${esc(UFIT[i][2])}</td><td>${FIT[UFIT[i][3]]}</td></tr>`).join('');
+document.getElementById('uvids').innerHTML=UV.map((v,i)=>{const r=Math.round(v[2]/v[3]);const tg=v[6]==='r'?'<span class="tag">Likely rendered</span>':v[6]==='g'?'<span class="tag">Likely AI video</span>':'';return `<article class="card"><div class="top"><span class="rk">${i+1}</span><a class="h" href="${prof(v[0])}">@${v[0]}</a></div><div class="nums"><span><b>${v[2]>=1?v[2]+'M':Math.round(v[2]*1000)+'K'}</b> views</span><span><b>${r.toLocaleString('en')}×</b> multiplier</span><span>${fol(v[3])} followers</span></div>${tg?`<div>${tg}</div>`:''}<div class="hook">${esc(v[4])}</div><p class="why">${esc(v[5])}</p><video class="clip" src="${uvf(v,i)}" controls playsinline preload="metadata"></video>${UMUTE.includes(i+1)?'<div class="mute">No audio track in Instagram\'s file</div>':''}<a class="ig" href="${reel(v[1])}" target="_blank" rel="noopener">Open on Instagram ↗</a></article>`}).join('');
+document.getElementById('upgs').innerHTML=UP.map((p,i)=>`<div class="pg"><div class="side"><h3>${i+1}. ${esc(p[1])}</h3><div class="hd">@${p[0]} · ${esc(p[2])}</div><div class="stats"><div><b>${p[3]}</b><span>followers</span></div><div><b>${p[5]}</b><span>posts</span></div><div><b>${p[4]}</b><span>following</span></div></div><p class="meta"><em>Median reel views:</em> ${esc(p[6])}</p><p class="meta"><em>Profile:</em> <a class="url" href="${prof(p[0])}">${prof(p[0])}</a></p><p class="meta"><em>Bio links:</em> ${esc(p[8])}</p></div><dl><dt>Bio</dt><dd class="bio">${esc(p[7])}</dd><dt>Topic</dt><dd>${esc(p[9])}</dd><dt>Repeating formula</dt><dd>${esc(p[10])}</dd><dt>Why it works</dt><dd>${esc(p[11])}</dd><dt>Top reels</dt><dd><ul class="tops">${p[12].map(t=>`<li><b>${esc(t[1])}</b><span><a class="url" href="${reel(t[0])}">${reel(t[0])}</a></span></li>`).join('')}</ul></dd></dl></div>`).join('');
+addEventListener("claude:export",e=>e.detail.setRows("#vids",V.map((v,i)=>({"Rank":i+1,"Page":"@"+v[0],"Link":reel(v[1]),"Views (M)":v[2]??"","Followers":fol(v[3]),"Hook":v[4],"Why":v[5]}))));
+}
+</script>
+<script src="firebase-config.js"></script>
+<script type="module" src="comments-live.js"></script>
+</body>
+</html>
