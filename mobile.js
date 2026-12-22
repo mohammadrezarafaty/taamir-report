@@ -26,10 +26,12 @@
   function onScroll(){
     tick=false;
     b.classList.toggle('show',window.scrollY>900);
-    var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<120)cur=i});
+    // Pick by position on the page: the nav order differs from the page order.
+    var cur=-1,best=-Infinity,end=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4;
+    secs.forEach(function(s,i){if(!s)return;var t=s.getBoundingClientRect().top;if((end||t<120)&&t>best){best=t;cur=i}});
     links.forEach(function(a,i){
       var on=i===cur;
-      if(on!==a.classList.contains('on')){a.classList.toggle('on',on);if(on)a.scrollIntoView({block:'nearest',inline:'center'})}
+      if(on!==a.classList.contains('on')){a.classList.toggle('on',on);if(on)nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}
     });
   }
   window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});

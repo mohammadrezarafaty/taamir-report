@@ -73,16 +73,21 @@ function setMode() {
 
 // ---- drawing ----
 const openSet = new Set();
+// The form is built once and never rebuilt, so a comment arriving from someone else
+// cannot move the cursor, close the phone keyboard or drop unsent text.
 const draw = b => {
   const id = b.dataset.id, list = db[id] || [], open = openSet.has(id);
-  const form = b.querySelector("form"), keep = form ? { x: form.querySelector("textarea").value, n: form.querySelector("input").value, f: document.activeElement && b.contains(document.activeElement) ? document.activeElement.tagName : "" } : null;
+  if (!b.querySelector("form")) {
+    b.innerHTML = `<button type="button" class="cmt"></button><div class="cmp"><div class="cml"></div><form class="cmf"><label class="cmlab" for="cmx-${id}">Comment on ${ex(b.dataset.label)}</label><textarea id="cmx-${id}" rows="3" maxlength="${MAXX}" placeholder="Write a comment"></textarea><div class="cmr"><input id="cmn-${id}" type="text" maxlength="${MAXN}" placeholder="Your name" aria-label="Your name"><button type="submit">Save</button></div><div class="cms" role="status"></div></form></div>`;
+    b.querySelector("input").value = getName();
+  }
+  const btn = b.querySelector(".cmt");
+  btn.textContent = list.length ? "Comments (" + list.length + ")" : "Add a comment";
+  btn.setAttribute("aria-expanded", open);
   b.classList.toggle("open", open);
-  b.innerHTML = `<button type="button" class="cmt" aria-expanded="${open}">${list.length ? "Comments (" + list.length + ")" : "Add a comment"}</button><div class="cmp" ${open ? "" : "hidden"}>${list.map((c, i) => `<div class="cmi"><div class="cmh"><b>${ex(c.n || "Anonymous")}</b><span>${when(c.t)}</span>${store && store.remove ? `<button type="button" class="cmd" data-i="${i}" aria-label="Delete this comment">Delete</button>` : ""}</div><p>${ex(c.x)}</p></div>`).join("")}<form class="cmf"><label class="cmlab" for="cmx-${id}">Comment on ${ex(b.dataset.label)}</label><textarea id="cmx-${id}" rows="3" maxlength="${MAXX}" placeholder="Write a comment"></textarea><div class="cmr"><input id="cmn-${id}" type="text" maxlength="${MAXN}" placeholder="Your name" aria-label="Your name"><button type="submit">Save</button></div></form></div>`;
-  const f = b.querySelector("form");
-  f.querySelector("textarea").value = keep ? keep.x : "";
-  f.querySelector("input").value = keep && keep.n ? keep.n : getName();
-  if (keep && keep.f === "TEXTAREA") f.querySelector("textarea").focus();
-  else if (keep && keep.f === "INPUT") f.querySelector("input").focus();
+  b.querySelector(".cmp").hidden = !open;
+  const html = list.map((c, i) => `<div class="cmi"><div class="cmh"><b>${ex(c.n || "Anonymous")}</b><span>${when(c.t)}</span>${store && store.remove ? `<button type="button" class="cmd" data-i="${i}" aria-label="Delete this comment">Delete</button>` : ""}</div><p>${ex(c.x)}</p></div>`).join("");
+  if (b._html !== html) { b._html = html; b.querySelector(".cml").innerHTML = html; }
 };
 function redrawAll() {
   targets.forEach(draw);
@@ -93,19 +98,21 @@ setMode(); redrawAll();
 
 document.addEventListener("click", e => {
   const t = e.target, b = t.closest && t.closest(".cm"); if (!b) return;
-  if (t.classList.contains("cmt")) { const id = b.dataset.id; openSet.has(id) ? openSet.delete(id) : openSet.add(id); draw(b); if (openSet.has(id)) b.querySelector("textarea").focus(); }
+  if (t.classList.contains("cmt")) { const id = b.dataset.id; openSet.has(id) ? openSet.delete(id) : openSet.add(id); if (openSet.has(id) && !b.querySelector("input").value) b.querySelector("input").value = getName(); draw(b); if (openSet.has(id)) b.querySelector("textarea").focus({ preventScroll: true }); }
   else if (t.classList.contains("cmd") && store.remove) store.remove(b.dataset.id, +t.dataset.i);
 });
 document.addEventListener("submit", async e => {
   const f = e.target.closest(".cmf"); if (!f) return; e.preventDefault();
   const b = f.closest(".cm"), ta = f.querySelector("textarea"), btn = f.querySelector("button[type=submit]");
   const x = ta.value.trim().slice(0, MAXX), n = f.querySelector("input").value.trim().slice(0, MAXN);
-  if (!x) return;
+  const say = m => { f.querySelector(".cms").textContent = m; };
+  if (!x) { say("Write a comment first."); ta.focus(); return; }
   try { localStorage.setItem(NKEY, n); } catch (_) { }
-  btn.disabled = true; btn.textContent = "Saving…";
-  try { ta.value = ""; await store.add(b.dataset.id, n, x); msg("Comment saved."); }
-  catch (err) { ta.value = x; msg("Not saved: " + (err.code || err.message) + ". Please try again."); }
-  finally { const nb = b.querySelector("button[type=submit]"); if (nb) { nb.disabled = false; nb.textContent = "Save"; } }
+  btn.disabled = true; btn.textContent = "Saving…"; say("");
+  const slow = setTimeout(() => say("Still saving. Check your internet connection and keep this page open."), 8000);
+  try { await store.add(b.dataset.id, n, x); if (ta.value.trim().slice(0, MAXX) === x) ta.value = ""; say("Comment saved."); }
+  catch (err) { say("Not saved: " + (err.code || err.message) + ". Your text is still here, please try again."); }
+  finally { clearTimeout(slow); btn.disabled = false; btn.textContent = "Save"; }
 });
 const asText = () => targets.filter(b => (db[b.dataset.id] || []).length).map(b => "## " + b.dataset.label + "\n" + db[b.dataset.id].map(c => "- " + (c.n || "Anonymous") + " (" + when(c.t) + "): " + c.x.replace(/\n/g, " ")).join("\n")).join("\n\n");
 document.getElementById("cmcopy")?.addEventListener("click", async () => {

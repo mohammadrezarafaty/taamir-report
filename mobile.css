@@ -9,6 +9,14 @@ nav a.on{background:var(--band);color:var(--band-ink)}
 .totop.show{opacity:1;pointer-events:auto}
 .totop:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 
+.cms{font-size:14px;font-weight:600;color:var(--acc-ink)}
+.cms:empty{display:none}
+.ftab td{overflow-wrap:anywhere}
+/* Tablets: two reel cards per row instead of one with wide black bars */
+@media (min-width:641px) and (max-width:900px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Phone held sideways: the whole video fits on screen */
+@media (max-height:500px) and (orientation:landscape){.clip{max-height:calc(100vh - 76px);max-height:calc(100svh - 76px);width:auto;max-width:100%;margin-inline:auto}}
+
 @media (max-width:640px){
   body{font-size:16px}
   .band{padding-block:28px;padding-inline:16px}
@@ -55,6 +63,7 @@ nav a.on{background:var(--band);color:var(--band-ink)}
   .side h3{font-size:20px}
   .stats b{font-size:19px}
   .tops li{grid-template-columns:3.8em minmax(0,1fr)}
+  .tops .url,.side .meta .url{display:flex;align-items:center;min-height:44px;padding-block:0}
 
   /* Tables become stacked cards */
   .tw{overflow:visible}
